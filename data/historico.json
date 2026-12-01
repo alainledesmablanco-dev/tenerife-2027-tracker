@@ -13,7 +13,7 @@
     "codigo_promo": null
   },
   "vuelos_abiertos": true,
-  "ultima_comprobacion": "2026-11-30 20:40",
+  "ultima_comprobacion": "2026-12-01 10:30",
   "tarifas_actuales": [],
   "registros": [
     {
@@ -4674,6 +4674,16 @@
       "tarifas_encontradas": 0,
       "vuelos_abiertos": true,
       "detalle_vuelos": "Desde 792 EUR los 3 con Vueling, directo, ida y vuelta 2027-08-08 -> 2027-08-16 (BIO->TFN)"
+    },
+    {
+      "fecha": "2026-12-01 10:30",
+      "mejor_por_noche": null,
+      "mejor_total": null,
+      "mejor_detalle": null,
+      "mejor_viaje": null,
+      "tarifas_encontradas": 0,
+      "vuelos_abiertos": false,
+      "detalle_vuelos": "Sin ventana de fechas que consultar"
     }
   ],
   "ofertas_vuelos": [
@@ -4777,30 +4787,30 @@
     }
   ],
   "referencia_noche": 283.86,
-  "otas_comprobado": "2026-11-30 01:41",
+  "otas_comprobado": "2026-12-01 10:30",
   "ofertas_otas": [
     {
       "entrada": "2027-08-02",
       "salida": "2027-08-09",
       "noches": 7,
       "hotel": "Hotel Landmar Costa Los Gigantes Family Resort",
-      "por_noche": 467.0,
-      "total": 3268.0,
+      "por_noche": 412.0,
+      "total": 2886.0,
       "total_estimado": false,
       "fuentes": [
         {
           "web": "Booking.com",
-          "por_noche": 467.0,
-          "total": 3268.0,
+          "por_noche": 412.0,
+          "total": 2886.0,
           "total_estimado": false
         }
       ]
     }
   ],
-  "otas_actualizado": "2026-11-30 01:41",
+  "otas_actualizado": "2026-12-01 10:30",
   "vuelos_actualizado": "2026-11-30 01:41",
   "combinaciones": [],
   "pasajeros": 3,
-  "vuelos_comprobado": "2026-11-30 01:41",
-  "detalle_vuelos": "Desde 792 EUR los 3 con Vueling, directo, ida y vuelta 2027-08-08 -> 2027-08-16 (BIO->TFN)"
+  "vuelos_comprobado": "2026-12-01 10:30",
+  "detalle_vuelos": "Sin ventana de fechas que consultar"
 }
