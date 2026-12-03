@@ -13,7 +13,7 @@
     "codigo_promo": null
   },
   "vuelos_abiertos": true,
-  "ultima_comprobacion": "2026-12-02 17:01",
+  "ultima_comprobacion": "2026-12-03 08:32",
   "tarifas_actuales": [],
   "registros": [
     {
@@ -4704,6 +4704,16 @@
       "tarifas_encontradas": 0,
       "vuelos_abiertos": false,
       "detalle_vuelos": "Sin ventana de fechas que consultar"
+    },
+    {
+      "fecha": "2026-12-03 08:32",
+      "mejor_por_noche": null,
+      "mejor_total": null,
+      "mejor_detalle": null,
+      "mejor_viaje": null,
+      "tarifas_encontradas": 0,
+      "vuelos_abiertos": false,
+      "detalle_vuelos": "Sin ventana de fechas que consultar"
     }
   ],
   "ofertas_vuelos": [
@@ -4807,7 +4817,7 @@
     }
   ],
   "referencia_noche": 283.86,
-  "otas_comprobado": "2026-12-02 03:30",
+  "otas_comprobado": "2026-12-03 08:32",
   "ofertas_otas": [
     {
       "entrada": "2027-08-02",
@@ -4815,22 +4825,22 @@
       "noches": 7,
       "hotel": "Hotel Landmar Costa Los Gigantes Family Resort",
       "por_noche": 413.0,
-      "total": 2888.0,
+      "total": 2890.0,
       "total_estimado": false,
       "fuentes": [
         {
           "web": "Booking.com",
           "por_noche": 413.0,
-          "total": 2888.0,
+          "total": 2890.0,
           "total_estimado": false
         }
       ]
     }
   ],
-  "otas_actualizado": "2026-12-02 03:30",
+  "otas_actualizado": "2026-12-03 08:32",
   "vuelos_actualizado": "2026-11-30 01:41",
   "combinaciones": [],
   "pasajeros": 3,
-  "vuelos_comprobado": "2026-12-02 17:01",
+  "vuelos_comprobado": "2026-12-03 08:32",
   "detalle_vuelos": "Sin ventana de fechas que consultar"
 }
