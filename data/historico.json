@@ -13,7 +13,7 @@
     "codigo_promo": null
   },
   "vuelos_abiertos": true,
-  "ultima_comprobacion": "2026-12-08 08:03",
+  "ultima_comprobacion": "2026-12-08 19:48",
   "tarifas_actuales": [
     {
       "entrada": "2027-08-08",
@@ -5041,6 +5041,28 @@
     },
     {
       "fecha": "2026-12-08 08:03",
+      "mejor_por_noche": 284.75,
+      "mejor_total": 2562.75,
+      "mejor_detalle": {
+        "entrada": "2027-08-08",
+        "salida": "2027-08-17",
+        "noches": 9,
+        "habitacion": "Suite",
+        "regimen": "Todo Incluido Plus",
+        "total": 2562.75,
+        "por_noche": 284.75,
+        "antes": 3015.0,
+        "descuento": "-15%",
+        "cancelable": true,
+        "codigo_promo": null
+      },
+      "mejor_viaje": 2982.0,
+      "tarifas_encontradas": 137,
+      "vuelos_abiertos": true,
+      "detalle_vuelos": "Desde 792 EUR los 3 con Vueling, directo, ida y vuelta 2027-08-08 -> 2027-08-17 (BIO->TFN)"
+    },
+    {
+      "fecha": "2026-12-08 19:48",
       "mejor_por_noche": 284.75,
       "mejor_total": 2562.75,
       "mejor_detalle": {
