@@ -13,7 +13,7 @@
     "codigo_promo": null
   },
   "vuelos_abiertos": true,
-  "ultima_comprobacion": "2026-12-07 20:36",
+  "ultima_comprobacion": "2026-12-08 08:03",
   "tarifas_actuales": [
     {
       "entrada": "2027-08-08",
@@ -5038,6 +5038,28 @@
       "tarifas_encontradas": 137,
       "vuelos_abiertos": true,
       "detalle_vuelos": "Desde 792 EUR los 3 con Vueling, directo, ida y vuelta 2027-08-08 -> 2027-08-17 (BIO->TFN)"
+    },
+    {
+      "fecha": "2026-12-08 08:03",
+      "mejor_por_noche": 284.75,
+      "mejor_total": 2562.75,
+      "mejor_detalle": {
+        "entrada": "2027-08-08",
+        "salida": "2027-08-17",
+        "noches": 9,
+        "habitacion": "Suite",
+        "regimen": "Todo Incluido Plus",
+        "total": 2562.75,
+        "por_noche": 284.75,
+        "antes": 3015.0,
+        "descuento": "-15%",
+        "cancelable": true,
+        "codigo_promo": null
+      },
+      "mejor_viaje": 2982.0,
+      "tarifas_encontradas": 137,
+      "vuelos_abiertos": true,
+      "detalle_vuelos": "Desde 792 EUR los 3 con Vueling, directo, ida y vuelta 2027-08-08 -> 2027-08-17 (BIO->TFN)"
     }
   ],
   "ofertas_vuelos": [
@@ -5141,7 +5163,7 @@
     }
   ],
   "referencia_noche": 283.86,
-  "otas_comprobado": "2026-12-07 01:55",
+  "otas_comprobado": "2026-12-08 08:03",
   "ofertas_otas": [
     {
       "entrada": "2027-08-02",
@@ -5161,8 +5183,8 @@
       ]
     }
   ],
-  "otas_actualizado": "2026-12-07 01:55",
-  "vuelos_actualizado": "2026-12-07 01:55",
+  "otas_actualizado": "2026-12-08 08:03",
+  "vuelos_actualizado": "2026-12-08 08:03",
   "combinaciones": [
     {
       "entrada": "2027-08-08",
@@ -5292,6 +5314,6 @@
     }
   ],
   "pasajeros": 3,
-  "vuelos_comprobado": "2026-12-07 01:55",
+  "vuelos_comprobado": "2026-12-08 08:03",
   "detalle_vuelos": "Desde 792 EUR los 3 con Vueling, directo, ida y vuelta 2027-08-08 -> 2027-08-17 (BIO->TFN)"
 }
