@@ -13,7 +13,7 @@
     "codigo_promo": null
   },
   "vuelos_abiertos": true,
-  "ultima_comprobacion": "2026-12-08 19:48",
+  "ultima_comprobacion": "2026-12-09 05:14",
   "tarifas_actuales": [
     {
       "entrada": "2027-08-08",
@@ -5082,6 +5082,28 @@
       "tarifas_encontradas": 137,
       "vuelos_abiertos": true,
       "detalle_vuelos": "Desde 792 EUR los 3 con Vueling, directo, ida y vuelta 2027-08-08 -> 2027-08-17 (BIO->TFN)"
+    },
+    {
+      "fecha": "2026-12-09 05:14",
+      "mejor_por_noche": 284.75,
+      "mejor_total": 2562.75,
+      "mejor_detalle": {
+        "entrada": "2027-08-08",
+        "salida": "2027-08-17",
+        "noches": 9,
+        "habitacion": "Suite",
+        "regimen": "Todo Incluido Plus",
+        "total": 2562.75,
+        "por_noche": 284.75,
+        "antes": 3015.0,
+        "descuento": "-15%",
+        "cancelable": true,
+        "codigo_promo": null
+      },
+      "mejor_viaje": null,
+      "tarifas_encontradas": 137,
+      "vuelos_abiertos": false,
+      "detalle_vuelos": "Todavia no hay vuelos a la venta para esas fechas. Las aerolineas suelen abrir la venta 10-12 meses antes"
     }
   ],
   "ofertas_vuelos": [
@@ -5185,7 +5207,7 @@
     }
   ],
   "referencia_noche": 283.86,
-  "otas_comprobado": "2026-12-08 08:03",
+  "otas_comprobado": "2026-12-09 05:14",
   "ofertas_otas": [
     {
       "entrada": "2027-08-02",
@@ -5205,137 +5227,10 @@
       ]
     }
   ],
-  "otas_actualizado": "2026-12-08 08:03",
+  "otas_actualizado": "2026-12-09 05:14",
   "vuelos_actualizado": "2026-12-08 08:03",
-  "combinaciones": [
-    {
-      "entrada": "2027-08-08",
-      "salida": "2027-08-15",
-      "noches": 7,
-      "habitacion": "Suite",
-      "hotel_total": 2115.0,
-      "hotel_por_noche": 302.14,
-      "aerolinea": "Vueling",
-      "destino": "TFN",
-      "vuelo_por_adulto": 289.0,
-      "vuelo_fuente": "Google Flights (SerpApi)",
-      "vuelos_total": 867.0,
-      "total": 2982.0
-    },
-    {
-      "entrada": "2027-08-08",
-      "salida": "2027-08-16",
-      "noches": 8,
-      "habitacion": "Suite",
-      "hotel_total": 2279.7,
-      "hotel_por_noche": 284.96,
-      "aerolinea": "Vueling",
-      "destino": "TFN",
-      "vuelo_por_adulto": 264.0,
-      "vuelo_fuente": "Google Flights (SerpApi)",
-      "vuelos_total": 792.0,
-      "total": 3071.7
-    },
-    {
-      "entrada": "2027-08-08",
-      "salida": "2027-08-15",
-      "noches": 7,
-      "habitacion": "Suite Ocean View",
-      "hotel_total": 2222.1,
-      "hotel_por_noche": 317.44,
-      "aerolinea": "Vueling",
-      "destino": "TFN",
-      "vuelo_por_adulto": 289.0,
-      "vuelo_fuente": "Google Flights (SerpApi)",
-      "vuelos_total": 867.0,
-      "total": 3089.1
-    },
-    {
-      "entrada": "2027-08-08",
-      "salida": "2027-08-16",
-      "noches": 8,
-      "habitacion": "Suite Ocean View",
-      "hotel_total": 2395.3,
-      "hotel_por_noche": 299.41,
-      "aerolinea": "Vueling",
-      "destino": "TFN",
-      "vuelo_por_adulto": 264.0,
-      "vuelo_fuente": "Google Flights (SerpApi)",
-      "vuelos_total": 792.0,
-      "total": 3187.3
-    },
-    {
-      "entrada": "2027-08-08",
-      "salida": "2027-08-15",
-      "noches": 7,
-      "habitacion": "Dúplex",
-      "hotel_total": 2322.9,
-      "hotel_por_noche": 331.84,
-      "aerolinea": "Vueling",
-      "destino": "TFN",
-      "vuelo_por_adulto": 289.0,
-      "vuelo_fuente": "Google Flights (SerpApi)",
-      "vuelos_total": 867.0,
-      "total": 3189.9
-    },
-    {
-      "entrada": "2027-08-08",
-      "salida": "2027-08-16",
-      "noches": 8,
-      "habitacion": "Dúplex",
-      "hotel_total": 2504.1,
-      "hotel_por_noche": 313.01,
-      "aerolinea": "Vueling",
-      "destino": "TFN",
-      "vuelo_por_adulto": 264.0,
-      "vuelo_fuente": "Google Flights (SerpApi)",
-      "vuelos_total": 792.0,
-      "total": 3296.1
-    },
-    {
-      "entrada": "2027-08-08",
-      "salida": "2027-08-17",
-      "noches": 9,
-      "habitacion": "Suite",
-      "hotel_total": 2562.75,
-      "hotel_por_noche": 284.75,
-      "aerolinea": "Vueling",
-      "destino": "TFN",
-      "vuelo_por_adulto": 264.0,
-      "vuelo_fuente": "Google Flights (SerpApi)",
-      "vuelos_total": 792.0,
-      "total": 3354.75
-    },
-    {
-      "entrada": "2027-08-08",
-      "salida": "2027-08-17",
-      "noches": 9,
-      "habitacion": "Suite Ocean View",
-      "hotel_total": 2692.8,
-      "hotel_por_noche": 299.2,
-      "aerolinea": "Vueling",
-      "destino": "TFN",
-      "vuelo_por_adulto": 264.0,
-      "vuelo_fuente": "Google Flights (SerpApi)",
-      "vuelos_total": 792.0,
-      "total": 3484.8
-    },
-    {
-      "entrada": "2027-08-08",
-      "salida": "2027-08-17",
-      "noches": 9,
-      "habitacion": "Dúplex",
-      "hotel_total": 2814.35,
-      "hotel_por_noche": 312.71,
-      "aerolinea": "Vueling",
-      "destino": "TFN",
-      "vuelo_por_adulto": 264.0,
-      "vuelo_fuente": "Google Flights (SerpApi)",
-      "vuelos_total": 792.0,
-      "total": 3606.35
-    }
-  ],
+  "combinaciones": [],
   "pasajeros": 3,
-  "vuelos_comprobado": "2026-12-08 08:03",
-  "detalle_vuelos": "Desde 792 EUR los 3 con Vueling, directo, ida y vuelta 2027-08-08 -> 2027-08-17 (BIO->TFN)"
+  "vuelos_comprobado": "2026-12-09 05:14",
+  "detalle_vuelos": "Todavia no hay vuelos a la venta para esas fechas. Las aerolineas suelen abrir la venta 10-12 meses antes"
 }
