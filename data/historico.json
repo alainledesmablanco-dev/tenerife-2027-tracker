@@ -13,7 +13,7 @@
     "codigo_promo": null
   },
   "vuelos_abiertos": true,
-  "ultima_comprobacion": "2026-12-17 14:40",
+  "ultima_comprobacion": "2026-12-17 23:56",
   "tarifas_actuales": [],
   "registros": [
     {
@@ -5167,6 +5167,16 @@
     },
     {
       "fecha": "2026-12-17 14:40",
+      "mejor_por_noche": null,
+      "mejor_total": null,
+      "mejor_detalle": null,
+      "mejor_viaje": null,
+      "tarifas_encontradas": 0,
+      "vuelos_abiertos": true,
+      "detalle_vuelos": "Desde 792 EUR los 3 con Vueling, directo, ida y vuelta 2027-08-08 -> 2027-08-17 (BIO->TFN)"
+    },
+    {
+      "fecha": "2026-12-17 23:56",
       "mejor_por_noche": null,
       "mejor_total": null,
       "mejor_detalle": null,
