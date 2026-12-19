@@ -13,7 +13,7 @@
     "codigo_promo": null
   },
   "vuelos_abiertos": true,
-  "ultima_comprobacion": "2026-12-18 23:36",
+  "ultima_comprobacion": "2026-12-19 13:38",
   "tarifas_actuales": [
     {
       "entrada": "2027-08-08",
@@ -5402,6 +5402,28 @@
       "tarifas_encontradas": 137,
       "vuelos_abiertos": true,
       "detalle_vuelos": "Desde 340 EUR los 3 con Volotea, directo, ida y vuelta 2027-08-08 -> 2027-08-15 (BIO->TFS)"
+    },
+    {
+      "fecha": "2026-12-19 13:38",
+      "mejor_por_noche": 295.48,
+      "mejor_total": 2659.36,
+      "mejor_detalle": {
+        "entrada": "2027-08-08",
+        "salida": "2027-08-17",
+        "noches": 9,
+        "habitacion": "Suite",
+        "regimen": "Todo Incluido Plus",
+        "total": 2659.36,
+        "por_noche": 295.48,
+        "antes": 3022.0,
+        "descuento": "-12%",
+        "cancelable": true,
+        "codigo_promo": null
+      },
+      "mejor_viaje": 2530.15,
+      "tarifas_encontradas": 137,
+      "vuelos_abiertos": true,
+      "detalle_vuelos": "Desde 340 EUR los 3 con Volotea, directo, ida y vuelta 2027-08-08 -> 2027-08-15 (BIO->TFS)"
     }
   ],
   "ofertas_vuelos": [
@@ -5505,7 +5527,7 @@
     }
   ],
   "referencia_noche": 283.86,
-  "otas_comprobado": "2026-12-18 23:36",
+  "otas_comprobado": "2026-12-19 13:38",
   "ofertas_otas": [
     {
       "entrada": "2027-08-02",
@@ -5525,8 +5547,8 @@
       ]
     }
   ],
-  "otas_actualizado": "2026-12-18 23:36",
-  "vuelos_actualizado": "2026-12-18 23:36",
+  "otas_actualizado": "2026-12-19 13:38",
+  "vuelos_actualizado": "2026-12-19 13:38",
   "combinaciones": [
     {
       "entrada": "2027-08-08",
@@ -5656,6 +5678,6 @@
     }
   ],
   "pasajeros": 3,
-  "vuelos_comprobado": "2026-12-18 23:36",
+  "vuelos_comprobado": "2026-12-19 13:38",
   "detalle_vuelos": "Desde 340 EUR los 3 con Volotea, directo, ida y vuelta 2027-08-08 -> 2027-08-15 (BIO->TFS)"
 }
