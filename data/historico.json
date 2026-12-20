@@ -13,7 +13,7 @@
     "codigo_promo": null
   },
   "vuelos_abiertos": true,
-  "ultima_comprobacion": "2026-12-20 13:56",
+  "ultima_comprobacion": "2026-12-20 23:14",
   "tarifas_actuales": [],
   "registros": [
     {
@@ -5248,6 +5248,16 @@
       "tarifas_encontradas": 0,
       "vuelos_abiertos": false,
       "detalle_vuelos": "Sin ventana de fechas que consultar"
+    },
+    {
+      "fecha": "2026-12-20 23:14",
+      "mejor_por_noche": null,
+      "mejor_total": null,
+      "mejor_detalle": null,
+      "mejor_viaje": null,
+      "tarifas_encontradas": 0,
+      "vuelos_abiertos": false,
+      "detalle_vuelos": "Sin ventana de fechas que consultar"
     }
   ],
   "ofertas_vuelos": [
@@ -5375,6 +5385,6 @@
   "vuelos_actualizado": "2026-12-19 13:38",
   "combinaciones": [],
   "pasajeros": 3,
-  "vuelos_comprobado": "2026-12-20 13:56",
+  "vuelos_comprobado": "2026-12-20 23:14",
   "detalle_vuelos": "Sin ventana de fechas que consultar"
 }
